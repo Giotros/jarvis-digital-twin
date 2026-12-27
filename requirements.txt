@@ -14,4 +14,4 @@ pydantic>=2.7
 
 # Development / testing
 pytest>=8.0
-ruff>=0.5
+ruff>=0.17.8
