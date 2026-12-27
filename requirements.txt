@@ -13,5 +13,5 @@ pydantic>=2.7
 # ray[train]>=2.9
 
 # Development / testing
-pytest>=8.0
+pytest>=9.2.0
 ruff>=0.5
