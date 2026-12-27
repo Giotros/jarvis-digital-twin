@@ -73,3 +73,6 @@ docs/thesis_skeleton.md
 
 # Προσχέδια αλληλογραφίας. Περιέχουν ονόματα και σημειώσεις για πρόσωπα.
 docs/email_*.md
+# Additions to merge into .gitignore (skip lines already present)
+.env.*
+!.env.example
